@@ -13,6 +13,7 @@ test:
   image: node:20-alpine
   needs: ["install"]
   script:
+    - npm install
     - npm test
 
 lint:
